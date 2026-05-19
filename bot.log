@@ -1,0 +1,1545 @@
+2026-05-19 09:54:46  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 09:54:46    Bot started
+2026-05-19 09:54:46  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 09:54:46    Owner ID : 6337743764
+2026-05-19 09:54:46    Databases ready
+2026-05-19 09:54:46  [INIT] Building application...
+2026-05-19 09:54:46  [INIT] All handlers registered. Starting polling...
+2026-05-19 09:54:47    Commands registered with Telegram
+2026-05-19 09:54:56    /start  → User 6337743764 (farziboss)  [Owner]
+2026-05-19 09:55:43  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 09:55:43    Bot started
+2026-05-19 09:55:43  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 09:55:43    Owner ID : 6337743764
+2026-05-19 09:55:43    Databases ready
+2026-05-19 09:55:43  [INIT] Building application...
+2026-05-19 09:55:43  [INIT] All handlers registered. Starting polling...
+2026-05-19 09:55:44    Commands registered with Telegram
+2026-05-19 09:57:28  Invalid token; aborting
+2026-05-19 09:58:08  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 09:58:08    Bot started
+2026-05-19 09:58:08  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 09:58:08    Owner ID : 6337743764
+2026-05-19 09:58:08    Databases ready
+2026-05-19 09:58:08  [INIT] Building application...
+2026-05-19 09:58:08  [INIT] All handlers registered. Starting polling...
+2026-05-19 09:58:13    Commands registered with Telegram
+2026-05-19 09:58:44    /start  → User 6337743764 (farziboss)  [Owner]
+2026-05-19 10:05:03  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:05:03    Bot started
+2026-05-19 10:05:03  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:05:03    Owner ID : 6337743764
+2026-05-19 10:05:03    Databases ready
+2026-05-19 10:05:03    Polling started — waiting for messages...
+2026-05-19 10:05:04    Commands registered with Telegram
+2026-05-19 10:06:42    Unauthorized access attempt  → User 7538718662
+2026-05-19 10:06:45    Access request  → User 7538718662 (Nirmal Singh, no username)
+2026-05-19 10:06:57    /requests  → Owner 6337743764  |  1 pending
+2026-05-19 10:07:02    User 6337743764 added 0 number(s)  |  Duplicates: 0  |  Invalid: 1  |  Total: 0
+2026-05-19 10:07:06  [CMD] /approve — user=6337743764 args=['7538718662']
+2026-05-19 10:07:06    Admin added  → 7538718662
+2026-05-19 10:07:06    /approve  → Owner approved User 7538718662
+2026-05-19 10:07:12    /start  → User 7538718662 (no username)  [Admin]
+2026-05-19 10:07:20    User 7538718662 added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 1
+2026-05-19 10:07:25    User 7538718662 added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 2
+2026-05-19 10:07:28    /count  → User 7538718662  |  Total numbers: 2
+2026-05-19 10:07:31    /check  → User 7538718662  |  Check mode ON
+2026-05-19 10:10:35  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:10:35    Bot started
+2026-05-19 10:10:35  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:10:35    Owner ID : 6337743764
+2026-05-19 10:10:35    Databases ready
+2026-05-19 10:10:35    Polling started — waiting for messages...
+2026-05-19 10:10:36    Commands registered with Telegram
+2026-05-19 10:10:38    User 7538718662 added 0 number(s)  |  Duplicates: 1  |  Invalid: 0  |  Total: 2
+2026-05-19 10:31:46  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:31:46    Bot started
+2026-05-19 10:31:46  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:31:46    Owner ID : 6337743764
+2026-05-19 10:31:46    Databases ready
+2026-05-19 10:31:46    Polling started — waiting for messages...
+2026-05-19 10:31:47    Commands registered with Telegram
+2026-05-19 10:31:48    /start  → User 7538718662 (no username)  [Admin]
+2026-05-19 10:31:52    /list  → User 7538718662  |  Listing 2 numbers
+2026-05-19 10:36:18  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:36:18    Bot started
+2026-05-19 10:36:18  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:36:18    Owner ID : 6337743764
+2026-05-19 10:36:18    Databases ready
+2026-05-19 10:36:18    Polling started — waiting for messages...
+2026-05-19 10:36:20    Commands registered with Telegram
+2026-05-19 10:36:25    /start  → User 7538718662 (no username)  [Admin]
+2026-05-19 10:36:49  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:36:49    Bot started
+2026-05-19 10:36:49  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:36:49    Owner ID : 6337743764
+2026-05-19 10:36:49    Databases ready
+2026-05-19 10:36:50    Polling started — waiting for messages...
+2026-05-19 10:36:51    Commands registered with Telegram
+2026-05-19 10:39:29  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:39:29    Bot started
+2026-05-19 10:39:29  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:39:29    Owner ID : 6337743764
+2026-05-19 10:39:29    Databases ready
+2026-05-19 10:39:29    Polling started — waiting for messages...
+2026-05-19 10:39:30    Commands registered with Telegram
+2026-05-19 10:39:41    Shutdown signal received — notifying all admins...
+2026-05-19 10:39:41    Notify failed for admin 7538718662: Unknown error in HTTP implementation: RuntimeError('This HTTPXRequest is not initialized!')
+2026-05-19 10:39:41    Shutdown notification sent to 0 admin(s)
+2026-05-19 10:39:41    Graceful shutdown complete
+2026-05-19 10:40:30  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:40:30    Bot started
+2026-05-19 10:40:30  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:40:30    Owner ID : 6337743764
+2026-05-19 10:40:30    Databases ready
+2026-05-19 10:40:30    Polling started — waiting for messages...
+2026-05-19 10:40:32    Commands registered with Telegram
+2026-05-19 10:40:32    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 10:40:32    Back online notification sent to 1 admin(s)
+2026-05-19 10:40:32    Startup notification complete
+2026-05-19 10:40:47    Shutdown signal received — notifying all admins...
+2026-05-19 10:40:49    Shutdown notification sent to 1 admin(s)
+2026-05-19 10:40:49    Graceful shutdown complete
+2026-05-19 10:40:54  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:40:54    Bot started
+2026-05-19 10:40:54  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:40:54    Owner ID : 6337743764
+2026-05-19 10:40:54    Databases ready
+2026-05-19 10:40:54    Polling started — waiting for messages...
+2026-05-19 10:40:55    Commands registered with Telegram
+2026-05-19 10:40:55    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 10:40:55    Back online notification sent to 1 admin(s)
+2026-05-19 10:40:55    Startup notification complete
+2026-05-19 10:43:05    Shutdown signal received — notifying all admins...
+2026-05-19 10:43:07    Shutdown notification sent to 1 admin(s)
+2026-05-19 10:43:07    Graceful shutdown complete
+2026-05-19 10:44:05  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:44:05    Bot started
+2026-05-19 10:44:05  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 10:44:05    Owner ID : 6337743764
+2026-05-19 10:44:05    Databases ready
+2026-05-19 10:44:05    Polling started — waiting for messages...
+2026-05-19 10:44:07    Commands registered with Telegram
+2026-05-19 10:44:07    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 10:44:07    Back online notification sent to 1 admin(s)
+2026-05-19 10:44:07    Startup notification complete
+2026-05-19 10:44:31    Unauthorized access attempt  → User 8230753078
+2026-05-19 10:44:37    Access request  → User 8230753078 (Raju Rai, @Sonuxy5013)
+2026-05-19 10:44:46  [CMD] /approve — user=6337743764 args=['8230753078']
+2026-05-19 10:44:46    Admin added  → 8230753078
+2026-05-19 10:44:46    /approve  → Owner approved User 8230753078
+2026-05-19 10:44:57    /start  → User 8230753078 (Sonuxy5013)  [Admin]
+2026-05-19 10:45:06    User 8230753078 added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 1
+2026-05-19 10:45:48    /count  → User 8230753078  |  Total numbers: 1
+2026-05-19 10:45:49    /count  → User 8230753078  |  Total numbers: 1
+2026-05-19 10:45:55    /check  → User 8230753078  |  Check mode ON
+2026-05-19 10:46:07    User 8230753078 checked 1 number(s)  |  Found: 1  |  Not found: 0
+2026-05-19 10:46:15    /check  → User 8230753078  |  Check mode ON
+2026-05-19 10:46:22    User 8230753078 checked 1 number(s)  |  Found: 0  |  Not found: 1
+2026-05-19 10:46:28    /list  → User 8230753078  |  Listing 1 numbers
+2026-05-19 10:46:45    Backup created  → backups/backup_8230753078_20260519_104645.db
+2026-05-19 10:46:45    /backup  → User 8230753078  |  File: backups/backup_8230753078_20260519_104645.db
+2026-05-19 10:47:07    /export  → User 8230753078  |  Exported 1 numbers
+2026-05-19 11:44:05  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:05  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:06  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:06  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:08  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:08  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:10  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:10  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:13  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 11:44:13  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 12:11:56    Shutdown signal received — notifying all admins...
+2026-05-19 12:11:58    Shutdown notification sent to 2 admin(s)
+2026-05-19 12:11:58    Graceful shutdown complete
+2026-05-19 12:12:00  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 12:12:00    Bot started
+2026-05-19 12:12:00  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 12:12:00    Owner ID : 6337743764
+2026-05-19 12:12:00    Databases ready
+2026-05-19 12:12:00    Polling started — waiting for messages...
+2026-05-19 12:12:01    Commands registered with Telegram
+2026-05-19 12:12:01    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 12:12:02    Back online notification sent to 2 admin(s)
+2026-05-19 12:12:02    Startup notification complete
+2026-05-19 12:19:35    User 8230753078 added 80 number(s)  |  Duplicates: 5  |  Invalid: 1  |  Total: 81
+2026-05-19 12:19:46    /count  → User 8230753078  |  Total numbers: 81
+2026-05-19 12:19:49    /list  → User 8230753078  |  Listing 81 numbers
+2026-05-19 12:20:03    /count  → User 8230753078  |  Total numbers: 81
+2026-05-19 12:20:08    /count  → User 8230753078  |  Total numbers: 81
+2026-05-19 12:40:04    User 8230753078 added 111 number(s)  |  Duplicates: 39  |  Invalid: 0  |  Total: 192
+2026-05-19 12:40:07    /count  → User 8230753078  |  Total numbers: 192
+2026-05-19 12:45:08    User 8230753078 added 22 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 214
+2026-05-19 12:47:14    User 8230753078 added 14 number(s)  |  Duplicates: 1  |  Invalid: 0  |  Total: 228
+2026-05-19 12:47:23    /count  → User 8230753078  |  Total numbers: 228
+2026-05-19 13:03:12    User 8230753078 added 16 number(s)  |  Duplicates: 5  |  Invalid: 0  |  Total: 244
+2026-05-19 13:03:25    /count  → User 8230753078  |  Total numbers: 244
+2026-05-19 13:10:48    User 8230753078 added 10 number(s)  |  Duplicates: 5  |  Invalid: 0  |  Total: 254
+2026-05-19 13:17:22    User 8230753078 added 25 number(s)  |  Duplicates: 3  |  Invalid: 0  |  Total: 279
+2026-05-19 13:33:39  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:39  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:40  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:40  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:42  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:42  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:44  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:44  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:47  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:33:47  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 13:57:00    User 8230753078 added 15 number(s)  |  Duplicates: 9  |  Invalid: 0  |  Total: 294
+2026-05-19 14:00:51  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:00:51  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:00:56  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:00:56  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:01:03  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:01:03  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:01:11  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:01:11  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:01:18  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:01:18  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:01:58    Shutdown signal received — notifying all admins...
+2026-05-19 14:01:59    Shutdown notification sent to 2 admin(s)
+2026-05-19 14:01:59    Graceful shutdown complete
+2026-05-19 14:02:01  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:02:01    Bot started
+2026-05-19 14:02:01  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:02:01    Owner ID : 6337743764
+2026-05-19 14:02:01    Databases ready
+2026-05-19 14:02:01    Polling started — waiting for messages...
+2026-05-19 14:02:02    Commands registered with Telegram
+2026-05-19 14:02:02    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 14:02:03    Back online notification sent to 2 admin(s)
+2026-05-19 14:02:03    Startup notification complete
+2026-05-19 14:02:40  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:02:40  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:02:45  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:02:45  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:02:52  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:02:52  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 14:04:25    Shutdown signal received — notifying all admins...
+2026-05-19 14:04:26    Shutdown notification sent to 2 admin(s)
+2026-05-19 14:04:26    Graceful shutdown complete
+2026-05-19 14:04:31  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:04:31    Bot started
+2026-05-19 14:04:31  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:04:31    Owner ID : 6337743764
+2026-05-19 14:04:31    Databases ready
+2026-05-19 14:04:31    Polling started — waiting for messages...
+2026-05-19 14:04:32    Commands registered with Telegram
+2026-05-19 14:04:32    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 14:04:33    Back online notification sent to 2 admin(s)
+2026-05-19 14:04:33    Startup notification complete
+2026-05-19 14:17:51    User 8230753078 added 6 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 300
+2026-05-19 14:18:04    /count  → User 8230753078  |  Total numbers: 300
+2026-05-19 14:18:20    Shutdown signal received — notifying all admins...
+2026-05-19 14:18:22    Shutdown notification sent to 2 admin(s)
+2026-05-19 14:18:22    Graceful shutdown complete
+2026-05-19 14:18:23  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:18:23    Bot started
+2026-05-19 14:18:23  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:18:23    Owner ID : 6337743764
+2026-05-19 14:18:23    Databases ready
+2026-05-19 14:18:23    Polling started — waiting for messages...
+2026-05-19 14:18:24    Commands registered with Telegram
+2026-05-19 14:18:24    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 14:18:25    Back online notification sent to 2 admin(s)
+2026-05-19 14:18:25    Startup notification complete
+2026-05-19 14:22:59    User 7538718662 added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 3
+2026-05-19 14:22:59    Auto-export updated  → user_exports/7538718662.txt  (3 numbers)
+2026-05-19 14:23:10    User 7538718662 added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 4
+2026-05-19 14:23:10    Auto-export updated  → user_exports/7538718662.txt  (4 numbers)
+2026-05-19 14:44:30    Shutdown signal received — notifying all admins...
+2026-05-19 14:44:32    Shutdown notification sent to 2 admin(s)
+2026-05-19 14:44:32    Graceful shutdown complete
+2026-05-19 14:44:52  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:44:52    Bot started
+2026-05-19 14:44:52  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 14:44:52    Owner ID : 6337743764
+2026-05-19 14:44:52    Databases ready
+2026-05-19 14:44:52    Polling started — waiting for messages...
+2026-05-19 14:44:53    Commands registered with Telegram
+2026-05-19 14:44:53    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 14:44:54    Back online notification sent to 2 admin(s)
+2026-05-19 14:44:54    Startup notification complete
+2026-05-19 14:45:03    /start  → User 7538718662 (no username)  [Admin]
+2026-05-19 14:45:19    /sbi  → User 7538718662  |  SBI mode activated  |  SBI total: 0
+2026-05-19 14:46:54    User 7538718662 [SBI] added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 1
+2026-05-19 14:46:54    Auto-export updated  → user_exports/7538718662_sbi.txt  (1 numbers)
+2026-05-19 14:48:18  [CMD] /addto — user=6337743764 args=[]
+2026-05-19 14:48:26    /listadmins  → Owner 6337743764  |  3 admins
+2026-05-19 14:48:46  [CMD] /addto — user=6337743764 args=[]
+2026-05-19 14:49:03  [CMD] /addto — user=6337743764 args=['8230753078']
+2026-05-19 14:49:03    /addto  → Owner 6337743764  |  Target admin: 8230753078  |  Waiting for numbers...
+2026-05-19 14:49:57    User 8230753078 [DEFAULT] added 48 number(s)  |  Duplicates: 17  |  Invalid: 0  |  Total: 348
+2026-05-19 14:49:57    Auto-export updated  → user_exports/8230753078.txt  (348 numbers)
+2026-05-19 14:50:20    /count  → User 8230753078  |  Default:348 SBI:0 UGB:0 Total:348
+2026-05-19 14:54:58    /count  → User 6337743764  |  Default:0 SBI:0 UGB:0 Total:0
+2026-05-19 14:55:09    /start  → User 6337743764 (farziboss)  [Owner]
+2026-05-19 15:04:12    User 8230753078 [DEFAULT] added 85 number(s)  |  Duplicates: 25  |  Invalid: 0  |  Total: 433
+2026-05-19 15:04:12    Auto-export updated  → user_exports/8230753078.txt  (433 numbers)
+2026-05-19 15:04:18    /count  → User 8230753078  |  Default:433 SBI:0 UGB:0 Total:433
+2026-05-19 15:39:49    Shutdown signal received — notifying all admins...
+2026-05-19 15:39:51    Shutdown notification sent to 2 admin(s)
+2026-05-19 15:39:51    Graceful shutdown complete
+2026-05-19 15:39:54  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 15:39:54    Bot started
+2026-05-19 15:39:54  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 15:39:54    Owner ID : 6337743764
+2026-05-19 15:39:54    Databases ready
+2026-05-19 15:39:54    Polling started — waiting for messages...
+2026-05-19 15:39:55    Commands registered with Telegram
+2026-05-19 15:39:55    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 15:39:56    Back online notification sent to 2 admin(s)
+2026-05-19 15:39:56    Startup notification complete
+2026-05-19 15:40:16    /start  → User 6337743764 (farziboss)  [Owner]
+2026-05-19 15:40:36    /listadmins  → Owner 6337743764  |  3 admins
+2026-05-19 15:40:51    👻 Ghost mode ON  → Owner 6337743764 now acting as admin 8230753078
+2026-05-19 15:40:54    /add  → User 6337743764 👻 [Admin 8230753078]  |  Waiting for mode selection
+2026-05-19 15:40:59    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Mode selected: SBI  |  Current total: 433
+2026-05-19 15:41:01    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Exited
+2026-05-19 15:41:17    👻 Ghost mode OFF  → Owner 6337743764 exited from admin 8230753078
+2026-05-19 15:45:36  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+  File "/Users/gurcharansingh/Desktop/bots/bot.py", line 589, in ghost_command
+    sbi_count = get_count(target_id, "sbi")
+  File "/Users/gurcharansingh/Desktop/bots/bot.py", line 311, in get_count
+    cur.execute("SELECT COUNT(*) FROM numbers")
+sqlite3.OperationalError: disk I/O error
+2026-05-19 15:45:48  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+  File "/Users/gurcharansingh/Desktop/bots/bot.py", line 589, in ghost_command
+    sbi_count = get_count(target_id, "sbi")
+  File "/Users/gurcharansingh/Desktop/bots/bot.py", line 311, in get_count
+    cur.execute("SELECT COUNT(*) FROM numbers")
+sqlite3.OperationalError: disk I/O error
+2026-05-19 15:46:04    Shutdown signal received — notifying all admins...
+2026-05-19 15:46:06    Shutdown notification sent to 2 admin(s)
+2026-05-19 15:46:06    Graceful shutdown complete
+2026-05-19 15:46:07  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 15:46:07    Bot started
+2026-05-19 15:46:07  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 15:46:07    Owner ID : 6337743764
+2026-05-19 15:46:07    Databases ready
+2026-05-19 15:46:07    Polling started — waiting for messages...
+2026-05-19 15:46:08    Commands registered with Telegram
+2026-05-19 15:46:08    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 15:46:08    Back online notification sent to 2 admin(s)
+2026-05-19 15:46:08    Startup notification complete
+2026-05-19 15:46:22    /start  → User 6337743764 (farziboss)  [Owner]
+2026-05-19 15:46:27    👻 Ghost mode ON  → Owner 6337743764 now acting as admin 8230753078
+2026-05-19 15:46:29    /list  → User 6337743764 👻 [Admin 8230753078]  |  SBI:0 UGB:0
+2026-05-19 15:46:36    /check  → User 6337743764 👻 [Admin 8230753078]  |  Check mode ON
+2026-05-19 15:46:58    /add  → User 6337743764 👻 [Admin 8230753078]  |  Waiting for mode selection
+2026-05-19 15:47:00    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Mode selected: SBI  |  Current total: 0
+2026-05-19 15:47:03    User 6337743764 👻 [Admin 8230753078] [SBI] added 433 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 433
+2026-05-19 15:47:03    Auto-export updated  → user_exports/8230753078.txt  (433 numbers)
+2026-05-19 15:47:11    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Changing mode
+2026-05-19 15:47:14    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Mode selected: UGB  |  Current total: 0
+2026-05-19 15:47:17    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Changing mode
+2026-05-19 15:47:18    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Mode selected: SBI  |  Current total: 433
+2026-05-19 15:47:20    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Exited
+2026-05-19 15:47:22    /list  → User 6337743764 👻 [Admin 8230753078]  |  SBI:433 UGB:0
+2026-05-19 15:47:36    👻 Ghost mode OFF  → Owner 6337743764 exited from admin 8230753078
+2026-05-19 16:27:25    Shutdown signal received — notifying all admins...
+2026-05-19 16:27:26    Shutdown notification sent to 2 admin(s)
+2026-05-19 16:27:26    Graceful shutdown complete
+2026-05-19 16:27:28  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 16:27:28    Bot started
+2026-05-19 16:27:28  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 16:27:28    Owner ID : 6337743764
+2026-05-19 16:27:28    Databases ready
+2026-05-19 16:27:28    Polling started — waiting for messages...
+2026-05-19 16:27:29    Commands registered with Telegram
+2026-05-19 16:27:29    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 16:27:30    Back online notification sent to 2 admin(s)
+2026-05-19 16:27:30    Startup notification complete
+2026-05-19 16:29:23    👻 Ghost mode ON  → Owner 6337743764 now acting as admin 8230753078
+2026-05-19 16:29:36    /list  → User 6337743764 👻 [Admin 8230753078]  |  SBI:433 UGB:0
+2026-05-19 16:29:41    /count  → User 6337743764 👻 [Admin 8230753078]  |  SBI:433 UGB:0 Total:433
+2026-05-19 16:30:48    /add  → User 6337743764 👻 [Admin 8230753078]  |  Waiting for mode selection
+2026-05-19 16:30:50    Add session  → User 6337743764 👻 [Admin 8230753078]  |  Mode selected: SBI  |  Current total: 433
+2026-05-19 16:30:54    User 6337743764 👻 [Admin 8230753078] [SBI] added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 434
+2026-05-19 16:30:54    Auto-export updated  → user_exports/8230753078_sbi.txt  (434 numbers)
+2026-05-19 16:33:37  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+  File "/Users/gurcharansingh/Desktop/bots/bot.py", line 1244, in save_numbers_handler
+    user_id = user.id
+AttributeError: 'NoneType' object has no attribute 'id'
+2026-05-19 16:34:26  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+  File "/Users/gurcharansingh/Desktop/bots/bot.py", line 1244, in save_numbers_handler
+    user_id = user.id
+AttributeError: 'NoneType' object has no attribute 'id'
+2026-05-19 16:34:28  Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 16:34:28  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-05-19 16:41:02    Shutdown signal received — notifying all admins...
+2026-05-19 16:41:04    Shutdown notification sent to 2 admin(s)
+2026-05-19 16:41:04    Graceful shutdown complete
+2026-05-19 16:41:05  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 16:41:05    Bot started
+2026-05-19 16:41:05  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 16:41:05    Owner ID   : 6337743764
+2026-05-19 16:41:05    Channel ID : -1003791633834
+2026-05-19 16:41:05    Databases ready
+2026-05-19 16:41:05    Polling started — waiting for messages...
+2026-05-19 16:41:06    Commands registered with Telegram
+2026-05-19 16:41:06    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 16:41:07    Back online notification sent to 2 admin(s)
+2026-05-19 16:41:07    Startup notification complete
+2026-05-19 16:42:01    User 6337743764 [SBI] added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 1
+2026-05-19 16:42:01    Auto-export updated  → user_exports/6337743764_sbi.txt  (1 numbers)
+2026-05-19 16:42:03    Channel push  → user_exports/6337743764_sbi.txt  (1 numbers)
+2026-05-19 16:52:51  [CMD] /deletefrom — user=6337743764 args=[]
+2026-05-19 16:53:25  [CMD] /deletefrom — user=6337743764 args=['8230753078']
+2026-05-19 16:53:25    /deletefrom  → Owner 6337743764  |  Target admin: 8230753078  |  Waiting for numbers...
+2026-05-19 16:53:30    Owner 6337743764 deleted 0 number(s) for admin 8230753078  |  Skipped: 1  |  Admin total: 434
+2026-05-19 16:53:53    User 6337743764 [SBI] added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 2
+2026-05-19 16:53:53    Auto-export updated  → user_exports/6337743764_sbi.txt  (2 numbers)
+2026-05-19 16:53:55    Channel push  → user_exports/6337743764_sbi.txt  (2 numbers)
+2026-05-19 17:05:38    /add  → User 6337743764  |  Waiting for mode selection
+2026-05-19 17:05:44    Add session  → User 6337743764  |  Mode selected: SBI  |  Current total: 2
+2026-05-19 17:05:56    User 6337743764 [SBI] added 5 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 7
+2026-05-19 17:05:56    Auto-export updated  → user_exports/6337743764_sbi.txt  (7 numbers)
+2026-05-19 17:05:57    Channel push  → user_exports/6337743764_sbi.txt  (7 numbers)
+2026-05-19 17:06:07    Add session  → User 6337743764  |  Exited
+2026-05-19 17:13:24  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+  File "/Users/gurcharansingh/Desktop/bots/bot.py", line 1258, in save_numbers_handler
+    user_id = user.id
+AttributeError: 'NoneType' object has no attribute 'id'
+2026-05-19 17:19:33    /add  → User 6337743764  |  Waiting for mode selection
+2026-05-19 17:19:44    Add session  → User 6337743764  |  Mode selected: SBI  |  Current total: 7
+2026-05-19 17:19:46    Add session  → User 6337743764  |  Exited
+2026-05-19 17:19:50    /list  → User 6337743764  |  SBI:7 UGB:0
+2026-05-19 17:19:59    /add  → User 6337743764  |  Waiting for mode selection
+2026-05-19 17:20:01    Add session  → User 6337743764  |  Mode selected: SBI  |  Current total: 7
+2026-05-19 17:20:04    User 6337743764 [SBI] added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 8
+2026-05-19 17:20:04    Auto-export updated  → user_exports/6337743764_sbi.txt  (8 numbers)
+2026-05-19 17:20:04    Channel push  → user_exports/6337743764_sbi.txt  (8 numbers)
+2026-05-19 17:39:38    Add session  → User 6337743764  |  Changing mode
+2026-05-19 17:39:40    Add session  → User 6337743764  |  Mode selected: SBI  |  Current total: 8
+2026-05-19 17:39:43    User 6337743764 [SBI] added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 9
+2026-05-19 17:39:43    Auto-export updated  → user_exports/6337743764_sbi.txt  (9 numbers)
+2026-05-19 17:39:44    Channel push  → user_exports/6337743764_sbi.txt  (9 numbers)
+2026-05-19 17:55:29    User 8230753078 [SBI] added 1 number(s)  |  Duplicates: 0  |  Invalid: 0  |  Total: 434
+2026-05-19 17:55:29    Auto-export updated  → user_exports/8230753078_sbi.txt  (434 numbers)
+2026-05-19 17:55:30    Channel push  → user_exports/8230753078_sbi.txt  (434 numbers)
+2026-05-19 17:56:57    User 8230753078 [SBI] added 11 number(s)  |  Duplicates: 2  |  Invalid: 0  |  Total: 445
+2026-05-19 17:56:57    Auto-export updated  → user_exports/8230753078_sbi.txt  (445 numbers)
+2026-05-19 17:57:01    Channel push  → user_exports/8230753078_sbi.txt  (445 numbers)
+2026-05-19 17:57:09    /count  → User 8230753078  |  SBI:445 UGB:0 Total:445
+2026-05-19 17:57:36    /check  → User 8230753078  |  Check mode ON
+2026-05-19 18:08:32    /count  → User 8230753078  |  SBI:445 UGB:0 Total:445
+2026-05-19 18:21:11  Error while getting Updates: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 18:21:11  No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+    stream = await self._connect(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_async/connection.py", line 124, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_backends/anyio.py", line 122, in connect_tcp
+    stream._raw_socket.setsockopt(*option)  # type: ignore[attr-defined] # pragma: no cover
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/contextlib.py", line 135, in __exit__
+    self.gen.throw(type, value, traceback)
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/httpx/_transports/default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+  File "/Users/gurcharansingh/Library/Python/3.9/lib/python/site-packages/telegram/request/_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 8] nodename nor servname provided, or not known
+2026-05-19 20:56:10    User 8230753078 checked 4 number(s)  |  Found: 4  |  Not found: 0
+2026-05-19 20:56:18    /check  → User 8230753078  |  Check mode ON
+2026-05-19 20:59:47    Shutdown signal received — notifying all admins...
+2026-05-19 20:59:49    Shutdown notification sent to 2 admin(s)
+2026-05-19 20:59:49    Graceful shutdown complete
+2026-05-19 21:39:43  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 21:39:43    Bot started
+2026-05-19 21:39:43  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-19 21:39:43    Owner ID   : 6337743764
+2026-05-19 21:39:43    Channel ID : -1003791633834
+2026-05-19 21:39:43    Databases ready
+2026-05-19 21:39:43    Polling started — waiting for messages...
+2026-05-19 21:39:45    Commands registered with Telegram
+2026-05-19 21:39:45    Graceful shutdown flag detected — sending 'back online' notification...
+2026-05-19 21:39:46    Back online notification sent to 2 admin(s)
+2026-05-19 21:39:46    Startup notification complete
